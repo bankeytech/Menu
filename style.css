@@ -1,0 +1,110 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+}
+
+body{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    /* letter-spacing: 5px; */
+}
+
+section{
+    margin-top: 50px;
+}
+
+.div-1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    margin-bottom: 25px;
+}
+
+.div-1 h3{
+    font-size: 45px;
+    letter-spacing: 2px;
+    padding-bottom: 8px;
+}
+
+.div-1 hr{
+    border: 2px solid blueviolet; 
+    width: 80px;
+}
+
+
+.categ{
+    display: flex;
+    gap: 0.9rem;
+    justify-content: center;
+}
+
+.categ button{
+    padding: 6px 12px;
+    border-radius: 6px;
+    background: transparent;
+    border-color: blueviolet;
+    color: blueviolet;
+    font-size: 16px;
+}
+
+.categ button:hover{
+    background-color: blueviolet;
+    color: white;
+}
+
+.contain-div {
+    margin: 65px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 3rem;
+}
+
+.sub-div {
+    display: flex;
+}
+
+.cont{
+    display: grid;
+    grid-template-columns: auto auto ;
+    justify-content: center;
+    align-content: center;
+    width: 600px;
+}
+
+.cont-img img{
+    width: 250px;
+    height: 145px;
+    border-radius: 10px;
+    border: 0.1rem solid blueviolet; 
+}
+
+.cont-text{
+    padding: 0px 18px;
+}
+.sub-cont-text{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    border-bottom: 2px dotted blue;
+    padding-bottom: 7px;
+    letter-spacing: 2.1px;
+    font-weight: bolder;
+    font-size: 17px;
+}
+
+.ccl{
+    color: blueviolet;
+}
+
+.cont-text p{
+    color: hsl(210, 22%, 49%);
+}
+
+.cont-text p{
+    padding: 15px 0px;
+    text-align: start;
+}
